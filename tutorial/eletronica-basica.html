@@ -69,7 +69,7 @@
                     <div class="bullet"></div><span>Eletrônica digital</span>
                 </a>
                 <a href="#topico8">
-                    <div class="bullet"></div><span>Microcontrolador</span>
+                    <div class="bullet"></div><span>Arduino</span>
                 </a>
             </nav>
         </div>
@@ -78,27 +78,176 @@
             <section id="topico0">
                 <h2>Introdução</h2>
                 <p>
-                    Olá, jovem inventor! Seja muito bem-vindo(a) ao tutorial <strong>A força da eletrônica</strong>, um
-                    tutorial
-                    para explorar o fascinante mundo dos circuitos, componentes e dispositivos eletrônicos!
+                    Olá, jovem inventor! Seja muito bem-vindo(a) ao guia <strong>A força da eletrônica</strong>, uma
+                    jornada feita para
+                    explorar o fascinante mundo dos circuitos, componentes e dispositivos eletrônicos!
                 </p>
                 <br>
                 <img src="../img/arcreator.png" alt="reator arc">
                 <br><br>
-                <p>Você já parou para pensar em como um LED acende, um motor começa a girar ou um robô consegue detectar um obstáculo? Por trás dessas tecnologias existe a eletrônica, presente em praticamente tudo ao nosso redor.</p>
+                <p>Você já parou para pensar em como um LED acende, um motor começa a girar ou um robô consegue detectar
+                    um obstáculo? Por trás dessas maravilhas da tecnologia existe a eletrônica, presente em praticamente
+                    tudo ao nosso redor.</p>
                 <br>
-                <p><strong>Mas afinal, o que é eletrônica?</strong> De forma simples, é a área da ciência e da tecnologia que estuda como utilizar componentes e circuitos para controlar a eletricidade e trabalhar com informações. É graças a ela que podemos captar sinais, processar dados e realizar ações, como acender uma luz, movimentar um motor ou identificar a presença de um objeto. Neste tutorial, você vai conhecer os fundamentos da eletrônica, aprender a utilizar o multímetro, identificar os principais componentes e montar seus próprios circuitos. Também vai descobrir como tudo isso se conecta ao Arduino, e a robótica.</p>
+                <p>Mas afinal, o que é eletrônica? De forma simples, é a área da ciência e da tecnologia que estuda como
+                    usar componentes e circuitos para controlar a eletricidade e trabalhar com informações. É graças a
+                    ela que podemos captar sinais, processar dados e realizar ações no mundo real. Neste guia, você vai
+                    aprender a usar o multímetro, identificar os principais componentes e montar seus próprios circuitos
+                    — descobrindo como tudo isso se conecta ao universo do Arduino e da robótica.</p>
                 <br>
-                <p>Não precisa ser um especialista, ter uma armadura de alta tecnologia ou contar com um assistente virtual para começar! Vamos partir do zero, com explicações simples, exemplos do cotidiano e muita prática. Afinal, até os grandes inventores precisam começar entendendo como funciona um resistor!</p>
+                <p>
+                    E pode ficar tranquilo: você não precisa ser um gênio bilionário, ter uma armadura voadora no
+                    armário ou contar com uma inteligência artificial rodando a sua oficina para começar! Vamos partir
+                    do zero, com explicações diretas e muita mão na massa. Afinal, antes de criar algo revolucionário,
+                    todo grande inventor precisa entender como funciona um simples resistor.
+                </p>
                 <br>
-                <p>O conteúdo está organizado em oito etapas, que vão apresentar os conhecimentos necessários para você explorar a eletrônica e desenvolver suas próprias criações. Ao longo do caminho, teremos experiências, testes de bancada, simulações e pequenos projetos para colocar as ideias em prática.</p>
+                <p>
+                    O conteúdo está organizado em oito etapas, trazendo os passos necessários para você dominar a
+                    eletrônica e desenvolver suas próprias criações. Ao longo do caminho, faremos experiências, testes
+                    de bancada, simulações e projetos práticos para tirar as ideias do papel.
+                </p>
                 <br>
-                <p>⚡Então, prepare sua bancada, separe os componentes e coloque a criatividade para funcionar. <strong>Está na hora de descobrir a força da eletrônica e transformar suas ideias em realidade!</strong></p>
+                <p>
+                    ⚡ Então, prepare sua bancada, separe os componentes e coloque a criatividade para funcionar. Está na
+                    hora de descobrir a força da eletrônica e transformar suas ideias em realidade!
+                </p>
             </section>
             <hr>
             <section id="topico1">
-                <h2>Energia</h2>
-                <p>Em produção...</p>
+                <h2>Energia: o começo de tudo</h2>
+                <p>Imagine a cena: você está na sua oficina, cercado por ferramentas, sensores, motores, placas de
+                    Arduino e uma pilha de sucata eletrônica cheia de potencial. Na sua cabeça, o projeto já está pronto
+                    — quase uma versão de bancada da armadura do Homem de Ferro.</p>
+                <p>Mas, antes de sair voando ou pedir ajuda para uma inteligência artificial, existe um detalhe
+                    fundamental que separa um monte de sucata de uma invenção de verdade: a energia.</p>
+                <p>Nem mesmo Tony Stark conseguiu tirar a primeira armadura da caverna sem antes resolver o problema da
+                    fonte de alimentação. Na robótica, na eletrônica e na informática, a regra é clara: sem energia,
+                    nada liga, nada processa e nenhum motor gira.</p>
+                <p>Neste primeiro módulo, vamos entender os fundamentos da eletricidade e descobrir como transformar
+                    movimento em energia. E pode ficar tranquilo: hoje não vamos construir um reator Arc no peito nem
+                    desmontar uma usina hidrelétrica. 🛠️</p>
+                <h3>O que é eletricidade?</h3>
+                <p>A eletricidade é um fenômeno físico ligado ao comportamento das cargas elétricas. Na prática, ela dá
+                    as caras de duas formas bem conhecidas no nosso dia a dia:</p>
+                <ul>
+                    <li>Eletricidade estática: Quando as cargas ficam acumuladas em um corpo, geralmente por atrito —
+                        aquele choque clássico ao encostar na maçaneta ou no gabinete do PC em dias secos.</li>
+                    <li>Corrente elétrica: Quando essas cargas entram em movimento ordenado por dentro de um material
+                        condutor.
+                        É justamente essa "fila organizada" de cargas em movimento que faz o seu computador ligar, o
+                        monitor acender e os motores de um robô girarem. Mas de onde vêm essas cargas? Para descobrir,
+                        precisamos dar um zoom microscópico na matéria.
+                    </li>
+                </ul>
+                <h3>Uma olhada dentro do átomo</h3>
+                <p>Tudo o que você vê na sua bancada é formado por matéria, e toda matéria é feita de átomos. Para a
+                    eletrônica, o que importa é saber que o átomo tem três peças principais:</p>
+                <ul>
+                    <li>Prótons: Têm carga elétrica positiva (+).</li>
+                    <li>Nêutrons: Não têm carga (são neutros).</li>
+                    <li>Elétrons: Têm carga elétrica negativa (-).</li>
+                </ul>
+                <p>Os prótons e nêutrons ficam "trancados" no núcleo do átomo. Já os elétrons ficam girando ao redor
+                    dele em órbitas. Em materiais como o cobre (usado nos fios), os elétrons da camada mais externa
+                    (camada de valência) são meio "desapegados" — com um empurrãozinho de energia, eles escapam do átomo
+                    e viram elétrons livres.
+                    Quando aplicamos uma força (tensão), esses elétrons livres começam a pular de átomo em átomo na
+                    mesma direção. Pronto: você acabou de criar uma corrente elétrica!</p>
+                <br>
+                <img src="../img/eletron.png" alt="elétron">
+                <h3>Condutores e isolantes</h3>
+                <p>Nem todo material gosta de deixar os elétrons passearem livremente. Na bancada, dividimos os
+                    materiais em dois times:</p>
+                <ul>
+                    <li>Condutores: Facilitam a passagem da corrente elétrica porque têm muitos elétrons livres. É o
+                        caso dos metais como cobre, alumínio, ouro e ferro.</li>
+                    <li>Isolantes: Dificultam (ou bloqueiam) a passagem da corrente, segurando bem seus elétrons.
+                        Exemplos: plástico, borracha, vidro e madeira seca.</li>
+                </ul>
+                <p>É por isso que os jumpers e fios do seu kit têm metal por dentro e plástico por fora. Em nossos
+                    projetos Maker, respeitar essa dupla é questão de sobrevivência do circuito: queremos que a
+                    eletricidade siga a trilha que desenhamos, e não que resolva pegar um atalho (o famoso
+                    curto-circuito) ou usar você como caminho! 😄</p>
+                <br>
+                <img src="../img/fios.png" alt="fios">
+                <h3>Um pouco da história</h3>
+                <p>A eletricidade não foi inventada em um laboratório, ela já fazia parte da natureza muito antes do
+                    primeiro ser humano levar um susto com um raio. O que a ciência fez foi aprender a observar,
+                    entender e domar essa força. Alguns nomes foram essenciais para chegarmos até os circuitos e o
+                    Arduino de hoje:</p>
+                <ul>
+                    <li><strong>Tales de Mileto:</strong> Na Antiguidade, percebeu que esfregar âmbar na pele de um
+                        animal atraía pequenos objetos, como pedaços de palha. Da palavra em latim para âmbar (electrum)
+                        nasceu o nome eletricidade.</li>
+                    <li><strong>Alessandro Volta:</strong> Por volta de 1800, empilhou discos de cobre e zinco separados
+                        por tecido embebido em ácido, criando a primeira pilha elétrica da história. O sobrenome dele
+                        batizou a unidade Volt.</li>
+                    <li><strong>Michael Faraday:</strong> Em 1831, descobriu a indução eletromagnética ao girar um disco
+                        de cobre entre os polos de um ímã, criando o princípio por trás de todos os geradores e motores
+                        elétricos.</li>
+                    <li><strong>Thomas Edison e Nikola Tesla:</strong> Edison popularizou a lâmpada incandescente e os
+                        sistemas comerciais de iluminação, enquanto Tesla desenvolveu a corrente alternada, permitindo
+                        que a energia viajasse por longas distâncias até iluminar cidades inteiras.</li>
+                </ul>
+                <p>E o melhor de tudo: séculos de ciência e experimentos malucos agora cabem literalmente na palma da
+                    sua mão, prontos para dar vida ao seu próximo protótipo.</p>
+                <br>
+                <img src="../img/infograficoeletricidade.png" alt="Linha do tempo resumida da história da eletricidade">
+                <h3>De onde vem a energia elétrica?</h3>
+                <p>Existe uma lei de ouro na Física: a energia não surge do nada nem desaparece, ela apenas se transforma. Isso significa que, para ter eletricidade na tomada, precisamos pegar alguma força da natureza e convertê-la em corrente elétrica. Veja as formas mais comuns de fazer isso:</p>
+                <ul>
+                    <li><strong>Usinas hidrelétricas:</strong> Usam a força da água represada caindo pela gravidade para girar turbinas gigantes (energia da água → movimento → eletricidade). É a principal fonte de energia aqui no Brasil.</li>
+                    <li><strong>Usinas termelétricas e nucleares:</strong> Usam calor (gerado pela queima de combustíveis, como gás e carvão, ou pela fissão nuclear) para ferver água. O vapor sob alta pressão empurra as pás das turbinas.</li>
+                    <li><strong>Energia eólica:</strong> A força do vento gira as pás dos aerogeradores, acionando um gerador lá no alto da torre.</li>
+                    <li><strong>Energia solar fotovoltaica:</strong> Aqui não tem nada girando! Os painéis feitos com células de silício convertem a luz do Sol diretamente em eletricidade.</li>
+                </ul>
+                <br>
+                <img src="../img/usinas.png" alt="geração de energia elétrica">
+                <h3>Como funciona um gerador elétrico?</h3>
+                <p>Se você reparar bem, quase todas as usinas acima têm um objetivo em comum: <strong>fazer alguma coisa girar.</strong> Esse movimento, chamado de energia cinética é entregue diretamente a um gerador elétrico.</p>
+                <p>Lembra de Michael Faraday e da indução eletromagnética? Graças à descoberta dele, sabemos que ao girar uma bobina de fios de cobre perto de um ímã (ou vice-versa), o campo magnético empurra os elétrons do fio e cria uma corrente elétrica.</p>
+                <p>Em resumo, o gerador é o tradutor perfeito da natureza para a eletrônica: ele recebe movimento e devolve eletricidade.</p>
+                <br>
+                <p>🤖 <strong>Nota do assistente:</strong> Um motor elétrico comum (como aqueles de carrinho de brinquedo) e um gerador são exatamente a mesma coisa por dentro! Ambos têm uma parte fixa com ímãs e uma parte móvel (chamada de rotor) com bobinas de cobre. Na prática, tudo depende de qual lado você começa o processo:</p>
+                <ul>
+                    <li>De eletricidade para movimento: Se você entrega energia nos terminais do motor, os campos magnéticos se atraem e se repelem, fazendo o eixo girar.</li>
+                    <li>De movimento para eletricidade: Se você gira o eixo do motor com a mão, o movimento das bobinas perto dos ímãs gera corrente elétrica nos terminais!</li>
+                </ul>
+                <br>
+                <img src="../img/bobinamotor.png" alt="Esquema interno de um motor DC mostrando ímãs permanentes e bobina giratória">
+                <h3>Corrente Contínua (CC) vs. Corrente Alternada (CA)</h3>
+                <p>Na hora de alimentar seus projetos, você vai lidar com dois tipos de comportamento da corrente elétrica. Entender a diferença entre eles evita que você queime seus componentes logo no primeiro teste:</p>
+                <br>
+                <p><strong>🔋 Corrente Contínua (CC ou DC - Direct Current)</strong></p>
+                <ul>
+                    <li>Como circula? Os elétrons fluem sempre em um único sentido, como a água correndo por um rio.</li>
+                    <li>Onde encontramos? Em pilhas, baterias, portas USB, power banks e na saída dos carregadores de celular.</li>
+                    <li>Uso na prática: É o "combustível" oficial do Arduino, LEDs, sensores e pequenos motores de bancada.</li>
+                </ul>
+                <br>
+                <p><strong>🔌 Corrente Alternada (CA ou AC - Alternating Current)</strong></p>
+                <ul>
+                    <li>Como circula? O sentido dos elétrons muda várias vezes por segundo, indo e voltando pelo fio.</li>
+                    <li>Onde encontramos? Nas tomadas da sua casa e nos fios da rede elétrica dos postes.</li>
+                    <li>Uso na prática: É a escolha ideal para viajar longas distâncias das usinas até as cidades sem grandes perdas de energia.</li>
+                </ul>
+                <br>
+                <p>🤖 <strong>Nota do assistente:</strong> A tomada da parede entrega CA para chegar até a sua casa, mas a fonte do seu computador ou carregador converte essa energia em CC para alimentar seus circuitos com segurança.</p>
+                <br>
+                <img src="../img/corrente.png" alt="Diagramas mostrando o sentido único da corrente contínua e o sentido alternado da corrente alternada">
+                <h3>Pilhas, baterias e fontes</h3>
+                <p>Todo circuito precisa de uma fonte de energia para sair do papel. Na sua bancada, você vai alimentar seus projetos usando três opções principais:</p>
+                <br>
+                <ul>
+                    <li><strong>Pilhas:</strong> São unidades individuais (chamadas de células) que usam reações químicas para gerar corrente contínua entre um polo positivo (+) e um negativo (-). Nas pilhas comuns, a energia acaba quando essa reação chega ao fim, mas também existem versões recarregáveis.</li>
+                    <li><strong>Baterias:</strong> Na prática, uma bateria nada mais é do que várias pilhas ligadas juntas dentro de uma mesma embalagem para entregar mais força ou durar mais tempo. As versões recarregáveis (como as de Íon-Lítio ou LiPo) são as favoritas na robótica porque oferecem excelente autonomia para alimentar motores e evitam o gasto constante de comprar pilhas novas a cada teste.</li>
+                    <li><strong>Fontes de alimentação:</strong> Quando o projeto não precisa sair andando pela sala, usamos fontes ligadas na tomada ou o próprio cabo USB do computador. Eles convertem a energia da rede elétrica em corrente contínua, garantindo energia constante e ilimitada durante a montagem e os testes na bancada.</li>
+                </ul>
+                <br>
+                <p>🤖 <strong>Nota do assistente:</strong> Quer um exemplo fácil? A bateria quadradinha de 9V que usamos muito no Arduino tem esse nome porque, se você abrir uma, vai encontrar seis mini-pilhas de 1,5V ligadas em série lá dentro!</p>
+                <br>
+                <img src="../img/pilhas.png" alt="Pilha AA, bateria 9V utilizados como fontes de energia em projetos maker">
             </section>
             <hr>
             <section id="topico2">
@@ -132,7 +281,7 @@
             </section>
             <hr>
             <section id="topico8">
-                <h2>Microcontroladores</h2>
+                <h2>Arduino</h2>
                 <p>Em produção...</p>
             </section>
         </div>
